@@ -1,0 +1,6 @@
+{
+    "name": "lunarixbe/locale-data",
+    "description": "Language resources used by Dummy",
+    "type": "library",
+    "require": {}
+}
